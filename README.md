@@ -1,13 +1,12 @@
-
 **Main Portfolio:** [https://rkbolinsky.github.io/Cybersecurity-Portfolio/](https://rkbolinsky.github.io/Cybersecurity-Portfolio/)
 **GitHub Profile:** [https://github.com/rkbolinsky](https://github.com/rkbolinsky)
 
 # IT Customer Support & Service Desk Operations
 
-**Author:** Ronald Keith Bolinsky  
-**Repository:** [rkbolinsky/IT-SUPPORT-Path](https://github.com/rkbolinsky/IT-SUPPORT-Path)  
-**Status:** Active | Building toward CompTIA A+ and remote support roles  
-**Current Focus:** Operating Systems Basics (in progress) → A+ Core 1
+**Author:** Ronald Keith Bolinsky
+**Repository:** [rkbolinsky/IT-SUPPORT-Path](https://github.com/rkbolinsky/IT-SUPPORT-Path)
+**Status:** Active | Building toward CompTIA A+ and remote support roles
+**Current Focus:** Cisco Networking Academy: Operating Systems Basics (Completed - 100% Final Exam) -> CompTIA A+ Core 1
 
 ---
 
@@ -31,6 +30,18 @@ This repository documents foundational IT support practices, troubleshooting met
 - **Date Awarded:** October 2, 2026
 - **Badge:** [View on Credly](https://www.credly.com/badges/266c99bc-f5a9-46d4-80dd-ab67f2dd5d3f)
 
+### Cisco Networking Academy: Operating Systems Basics
+- **Issuer:** Cisco Networking Academy
+- **Awarded To:** Ronald Bolinsky
+- **Date Awarded:** December 5, 2026
+- **Badge:** [View on Credly](https://www.credly.com/users/ronald-bolinsky)
+
+---
+
+## Technical Runbooks & Study Notes
+
+- **[Operating Systems Basics Runbook](operating-systems/operating-systems-basics-runbook.md):** Comprehensive reference and study notes covering Windows & Linux OS management, Mobile OS & Security, and Network Connectivity Basics (Completed with 100% Final Exam).
+
 ---
 
 ## Core Competencies
@@ -42,32 +53,11 @@ This repository documents foundational IT support practices, troubleshooting met
 
 ---
 
-## Help Desk SOP – First-Contact Resolution
+## Help Desk SOP - First-Contact Resolution
 
-1. **Identify & Define the Problem**  
-   Let the user describe the issue for the first 60 seconds without interruption. Ask focused questions about what changed and the scope of the problem.
-
-2. **Formulate & Test Theories**  
-   Start with the most likely and least disruptive theory. Test and re-evaluate based on results.
-
-3. **Remote Assistance (if needed)**  
-   Confirm consent, explain what you will do, verify compatibility, and keep the user informed throughout the session.
-
-4. **Resolve & Document**  
-   Verify the fix with the user. Log all steps, tests, and the resolution clearly in the ticket.
-
----
-
-## Current Progress
-
-- [x] IT Customer Support Basics
-- [x] Computer Hardware Basics
-- [ ] Operating Systems Basics (in progress)
-- [ ] Linux Unhatched
-- [ ] CompTIA A+ Core 1 & Core 2
-
-*Notes and lab summaries will be added as courses are completed.*
-
----
-
-**Last updated:** October 2026
+1. **Identify & Define the Problem**
+2. **Establish a Theory of Probable Cause**
+3. **Test the Theory to Determine Cause**
+4. **Establish a Plan of Action & Implement the Solution**
+5. **Verify Full System Functionality & Implement Preventive Measures**
+6. **Document Findings, Actions, and Outcomes**
