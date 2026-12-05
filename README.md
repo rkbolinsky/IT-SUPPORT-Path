@@ -41,6 +41,7 @@ This repository documents foundational IT support practices, troubleshooting met
 ## Technical Runbooks & Study Notes
 
 - **[Operating Systems Basics Runbook](operating-systems/operating-systems-basics-runbook.md):** Comprehensive reference and study notes covering Windows & Linux OS management, Mobile OS & Security, and Network Connectivity Basics (Completed with 100% Final Exam).
+- **[Operating Systems Basics Vocabulary](operating-systems/operating-systems-basics-vocabulary.md):** Structured, concise vocabulary list covering core OS, Mobile OS & Security, and Network Connectivity concepts.
 
 ---
 
